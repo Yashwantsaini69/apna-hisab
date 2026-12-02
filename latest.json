@@ -1,0 +1,8 @@
+{
+  "versionCode": 4,
+  "versionName": "0.4.0-debug",
+  "apkUrl": "https://github.com/Yashwantsaini69/apna-hisab/releases/latest/download/ApnaHisab.apk",
+  "sha256": "440bbca235e0859d6e039f734b8538c1aaedb68357b412e77f60befa704e9a1b",
+  "notes": "OTA test build v4",
+  "force": false
+}
