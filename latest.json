@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5.0-debug",
+  "versionCode": 6,
+  "versionName": "0.6.0-debug",
   "apkUrl": "https://github.com/Yashwantsaini69/apna-hisab/releases/latest/download/ApnaHisab.apk",
-  "sha256": "1870e8f829ae2ab6a3ac2ca30c6deb22f8daffbb75938aa08053279b4f0cb2c2",
-  "notes": "Black glass theme v5",
+  "sha256": "cbdd3f25b1997fbe2ff058b41f744e3406c47a595edefffc501f264070b80e81",
+  "notes": "Add Party next to Split expenses; solid dialog backgrounds",
   "force": false
 }
