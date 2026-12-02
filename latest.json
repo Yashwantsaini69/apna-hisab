@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7.0-debug",
+  "versionCode": 8,
+  "versionName": "0.8.0-debug",
   "apkUrl": "https://github.com/Yashwantsaini69/apna-hisab/releases/latest/download/ApnaHisab.apk",
-  "sha256": "3e9d58299870c205c20ea0647c7ed168135ed8c625dbf6904757a815e6981291",
-  "notes": "Solid background for Add Expense dialog in Split groups",
+  "sha256": "3fd710673d5c4ef00a24816ddd217a5c3874418a69249a00332e4d4c6e914399",
+  "notes": "Reliable in-app OTA download with redirects and progress",
   "force": false
 }
