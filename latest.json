@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "0.9.1-debug",
+  "versionCode": 11,
+  "versionName": "0.9.2-debug",
   "apkUrl": "https://github.com/Yashwantsaini69/apna-hisab/releases/latest/download/ApnaHisab.apk",
-  "sha256": "d51ed4175741e9c0317e6a8ef0f25f361b4723cefb148bca8f794c10067edb22",
-  "notes": "New app logo and launcher icon. Split sync from v0.9.0 included.",
+  "sha256": "a3019865d728326cde57100cc015f21c68d933000ce9e95c9603d3a1be1085df",
+  "notes": "Group sharing with 8-character invite codes, cross-account shared split groups, near-real-time shared sync, and the sync-error handling fix.",
   "force": false
 }
