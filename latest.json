@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8.0-debug",
+  "versionCode": 9,
+  "versionName": "0.9.0-debug",
   "apkUrl": "https://github.com/Yashwantsaini69/apna-hisab/releases/latest/download/ApnaHisab.apk",
-  "sha256": "3fd710673d5c4ef00a24816ddd217a5c3874418a69249a00332e4d4c6e914399",
-  "notes": "Reliable in-app OTA download with redirects and progress",
+  "sha256": "c142a22f9231ed899b57434a36a0dc3b3ce1dd32f3d522b12c1e23e75c7affd8",
+  "notes": "Split groups, members and expenses now sync across devices with the same account.",
   "force": false
 }
