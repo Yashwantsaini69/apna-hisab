@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6.0-debug",
+  "versionCode": 7,
+  "versionName": "0.7.0-debug",
   "apkUrl": "https://github.com/Yashwantsaini69/apna-hisab/releases/latest/download/ApnaHisab.apk",
-  "sha256": "48b025b272b1f0ccc6851ea3441216be8684aaad04e062f2d9dd4ed42f721323",
-  "notes": "Add Party next to Split expenses; solid dialog backgrounds",
+  "sha256": "3e9d58299870c205c20ea0647c7ed168135ed8c625dbf6904757a815e6981291",
+  "notes": "Solid background for Add Expense dialog in Split groups",
   "force": false
 }
