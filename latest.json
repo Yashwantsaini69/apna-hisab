@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "0.9.5-debug",
+  "versionCode": 15,
+  "versionName": "0.9.6-debug",
   "apkUrl": "https://github.com/Yashwantsaini69/apna-hisab/releases/latest/download/ApnaHisab.apk",
-  "sha256": "e73b5d226f260e80c34d30abc505ce191dffc6e1151f80211c43e41a39982806",
-  "notes": "Age screen ab From/To date difference dikhata hai: Years, Months, Days + selected dates aur Next button.",
+  "sha256": "9b27df2586a7cb1656cbe3a0e5b3d8b63d7dcc9d725d0e57ccefaf4a87730dc1",
+  "notes": "Next ab countdown dikhata hai: agla birthday/anniversary date aur 'in N days'. Dates badalne par turant update.",
   "force": false
 }
