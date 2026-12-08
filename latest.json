@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "0.9.4-debug",
+  "versionCode": 14,
+  "versionName": "0.9.5-debug",
   "apkUrl": "https://github.com/Yashwantsaini69/apna-hisab/releases/latest/download/ApnaHisab.apk",
-  "sha256": "4d90f39651bb0ed3c6376be938e02e4aad027c791c83eb4113ce5d80d23e2438",
-  "notes": "Notes ab device ke beech sync hote hain (categories + notes). Home pe naya Age calculator.",
+  "sha256": "e73b5d226f260e80c34d30abc505ce191dffc6e1151f80211c43e41a39982806",
+  "notes": "Age screen ab From/To date difference dikhata hai: Years, Months, Days + selected dates aur Next button.",
   "force": false
 }
