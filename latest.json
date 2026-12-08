@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "0.9.2-debug",
+  "versionCode": 12,
+  "versionName": "0.9.3-debug",
   "apkUrl": "https://github.com/Yashwantsaini69/apna-hisab/releases/latest/download/ApnaHisab.apk",
-  "sha256": "a3019865d728326cde57100cc015f21c68d933000ce9e95c9603d3a1be1085df",
-  "notes": "Group sharing with 8-character invite codes, cross-account shared split groups, near-real-time shared sync, and the sync-error handling fix.",
+  "sha256": "a04dd8ac166427753a62178b30f9d2e1e46223f32e33a6cc2ca9f06ed4646163",
+  "notes": "Notes ab titles ke saath (har title me dated notes). Home pe naya EMI calculator.",
   "force": false
 }
