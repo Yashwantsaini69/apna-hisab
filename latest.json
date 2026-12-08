@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "0.9.10-debug",
+  "versionCode": 20,
+  "versionName": "0.9.11-debug",
   "apkUrl": "https://github.com/Yashwantsaini69/apna-hisab/releases/latest/download/ApnaHisab.apk",
-  "sha256": "aee15eef96f75f28c941cf090fe524a9a161e6c2b4475afce4efd6a1c2c42df1",
-  "notes": "Age: 'Next:' line hataya, Difference card me neeche 'Upcoming' (In 4 Days / In 1 Month 2 Days), khulne pe 0. Home: sync ke paas balance hide (***) button; app khulte hi update check.",
+  "sha256": "3136f02910ecf0572270c25656aee06de426a88b7cba7e20319e9762df0c1ccd",
+  "notes": "Mask ab *** (bina brackets). Settings > Appearance me 'Hide amounts' switch; 'Choose how Apna Hisab looks' line hatayi.",
   "force": false
 }
