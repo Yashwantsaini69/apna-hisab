@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "0.9.7-debug",
+  "versionCode": 17,
+  "versionName": "0.9.8-debug",
   "apkUrl": "https://github.com/Yashwantsaini69/apna-hisab/releases/latest/download/ApnaHisab.apk",
-  "sha256": "fa4b28d8abb219e09b3e8aff990ae1f31cb8bd8ef3ae6fe501c6f04bd9fd8bcc",
-  "notes": "Age screen: Next button hataya, From ke neeche 'Next: date (In N days)', aur Total Months/Weeks/Days/Hours/Minutes/Seconds breakdown grid.",
+  "sha256": "b66749b4060913946d2bd9b6b9cca9e804f1fd258124448476ea6cce60d26de4",
+  "notes": "Age screen: From field sirf date dikhata hai; Difference card me From date ke neeche 'Upcoming' + 'In N days' (dono dates chunne par).",
   "force": false
 }
