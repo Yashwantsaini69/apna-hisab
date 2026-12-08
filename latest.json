@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "0.9.3-debug",
+  "versionCode": 13,
+  "versionName": "0.9.4-debug",
   "apkUrl": "https://github.com/Yashwantsaini69/apna-hisab/releases/latest/download/ApnaHisab.apk",
-  "sha256": "a04dd8ac166427753a62178b30f9d2e1e46223f32e33a6cc2ca9f06ed4646163",
-  "notes": "Notes ab titles ke saath (har title me dated notes). Home pe naya EMI calculator.",
+  "sha256": "4d90f39651bb0ed3c6376be938e02e4aad027c791c83eb4113ce5d80d23e2438",
+  "notes": "Notes ab device ke beech sync hote hain (categories + notes). Home pe naya Age calculator.",
   "force": false
 }
