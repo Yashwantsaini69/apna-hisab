@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "0.9.8-debug",
+  "versionCode": 18,
+  "versionName": "0.9.9-debug",
   "apkUrl": "https://github.com/Yashwantsaini69/apna-hisab/releases/latest/download/ApnaHisab.apk",
-  "sha256": "b66749b4060913946d2bd9b6b9cca9e804f1fd258124448476ea6cce60d26de4",
-  "notes": "Age screen: From field sirf date dikhata hai; Difference card me From date ke neeche 'Upcoming' + 'In N days' (dono dates chunne par).",
+  "sha256": "9fe001b7e993063917ef901c94c708638e713a6e0b2cb0007b6c58ead41b8d0f",
+  "notes": "Rollback: Age screen v0.9.7 wala behaviour (pehle se dates selected, From ke neeche Next line, breakdown grid).",
   "force": false
 }
