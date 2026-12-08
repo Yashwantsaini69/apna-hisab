@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "0.9.6-debug",
+  "versionCode": 16,
+  "versionName": "0.9.7-debug",
   "apkUrl": "https://github.com/Yashwantsaini69/apna-hisab/releases/latest/download/ApnaHisab.apk",
-  "sha256": "9b27df2586a7cb1656cbe3a0e5b3d8b63d7dcc9d725d0e57ccefaf4a87730dc1",
-  "notes": "Next ab countdown dikhata hai: agla birthday/anniversary date aur 'in N days'. Dates badalne par turant update.",
+  "sha256": "fa4b28d8abb219e09b3e8aff990ae1f31cb8bd8ef3ae6fe501c6f04bd9fd8bcc",
+  "notes": "Age screen: Next button hataya, From ke neeche 'Next: date (In N days)', aur Total Months/Weeks/Days/Hours/Minutes/Seconds breakdown grid.",
   "force": false
 }
