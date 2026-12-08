@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "0.9.9-debug",
+  "versionCode": 19,
+  "versionName": "0.9.10-debug",
   "apkUrl": "https://github.com/Yashwantsaini69/apna-hisab/releases/latest/download/ApnaHisab.apk",
-  "sha256": "9fe001b7e993063917ef901c94c708638e713a6e0b2cb0007b6c58ead41b8d0f",
-  "notes": "Rollback: Age screen v0.9.7 wala behaviour (pehle se dates selected, From ke neeche Next line, breakdown grid).",
+  "sha256": "aee15eef96f75f28c941cf090fe524a9a161e6c2b4475afce4efd6a1c2c42df1",
+  "notes": "Age: 'Next:' line hataya, Difference card me neeche 'Upcoming' (In 4 Days / In 1 Month 2 Days), khulne pe 0. Home: sync ke paas balance hide (***) button; app khulte hi update check.",
   "force": false
 }
