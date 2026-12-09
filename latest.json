@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "0.9.11-debug",
+  "versionCode": 21,
+  "versionName": "0.9.12-debug",
   "apkUrl": "https://github.com/Yashwantsaini69/apna-hisab/releases/latest/download/ApnaHisab.apk",
-  "sha256": "3136f02910ecf0572270c25656aee06de426a88b7cba7e20319e9762df0c1ccd",
-  "notes": "Mask ab *** (bina brackets). Settings > Appearance me 'Hide amounts' switch; 'Choose how Apna Hisab looks' line hatayi.",
+  "sha256": "9e8ae66640e76b5f587d059b4029b68eea2f24e87b198a79d2c94aba4f63a696",
+  "notes": "Settings me hide switch hataya (ab sirf Home ke eye button se). Home pe Age ke paas 'Coming soon' card wapas.",
   "force": false
 }
