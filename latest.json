@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "0.9.13-debug",
+  "versionCode": 23,
+  "versionName": "0.9.14-debug",
   "apkUrl": "https://github.com/Yashwantsaini69/apna-hisab/releases/latest/download/ApnaHisab.apk",
-  "sha256": "2995e43397e3ee290e1ad54f09a1880c16f9fa31e8ef231d6e9d44353266d559",
-  "notes": "EMI calculator me repayment planner: planned monthly payment, annual step-up, annual prepayment, flat ke liye rebate/fee, original vs planned comparison aur month-wise schedule. UI compact kiya.",
+  "sha256": "c5fca213374b1f209c0a4c8ab97b6980411355f0f851a088db786a032e88116d",
+  "notes": "Months/Years ke bagal me Reducing/Flat method toggle. Naya Export PDF: EMI plan, original vs planned comparison aur dono schedules A4 PDF me Download/ApnaHisab me save hota hai.",
   "force": false
 }
